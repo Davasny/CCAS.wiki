@@ -1,4 +1,4 @@
-Dashboard:
+Dashboard (amounts are fake ;):
 ![Dashboard](https://github.com/Davasny/CCAS/blob/master/docs/img/Screen_dashboard.png)
 
 Exchanges:
